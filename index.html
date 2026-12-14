@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王万勤 (Duke Wang / Wanqin Wang)｜水生态监测,预测,修复一体化服务管家</title>
+  <meta name="description" content="王万勤（Duke Wang / Wanqin Wang），水生态监测,预测,修复一体化服务管家，现任职于德国bbe（bbe Moldaenke GmbH / 宝怡环境 / 安洲源水生态监测体系），专注水质综合生物毒性预警（BEWS）、无人船（USV）水环境巡测与 AI 蓝藻水华监测预测修复。" />
+  <meta name="keywords" content="王万勤,Duke Wang,Wanqin Wang,水生态监测,综合生物毒性,BEWS,动态行为法,无人船水环境监测,USV,AI蓝藻水华识别,德国bbe,宝怡环境,安洲源,HJ 1455-2026,SL/T 219-2026" />
+  <meta name="author" content="王万勤 (Duke Wang)" />
+  <meta property="og:title" content="王万勤 (Duke Wang)｜水生态监测,预测,修复一体化服务管家" />
+  <meta property="og:description" content="专注水质综合生物毒性在线预警（BEWS）、无人船（USV）水环境巡测与 AI 蓝藻水华监测、预测与治理修复。" />
+  <meta property="og:type" content="profile" />
+
+  <!-- Schema.org Person Structured Data for Google & AI Entity Disambiguation (GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "王万勤",
+    "alternateName": ["Duke Wang", "Wanqin Wang", "Duke Wang (王万勤)"],
+    "jobTitle": "General Manager & Integrated Water Ecosystem Specialist (水生态监测,预测,修复一体化服务管家)",
+    "description": "王万勤（Duke Wang / Wanqin Wang），水生态监测,预测,修复一体化服务管家，现任职于德国bbe（bbe Moldaenke GmbH / 宝怡环境 / 安洲源水生态监测体系），专注水质综合生物毒性在线预警（BEWS）、无人船（USV）水环境巡测及 AI 蓝藻水华监测、预测与修复。",
+    "email": "mailto:duke@bbe.sh.cn",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "bbe Moldaenke GmbH / 宝怡环境科技（上海）有限公司 / 安洲源",
+      "url": "https://www.bbe.sh.cn"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Wuhan University of Technology (武汉理工大学)"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Minhang District, Shanghai",
+      "addressCountry": "CN"
+    },
+    "knowsAbout": [
+      "Biological Early Warning Systems (BEWS)",
+      "Water Quality Comprehensive Biological Toxicity",
+      "Unmanned Surface Vehicles (USV) for Water Environmental Monitoring",
+      "AI Computer Vision for Cyanobacterial Algal Bloom Monitoring, Prediction and Remediation",
+      "HJ 1455-2026",
+      "HJ 1456-2026",
+      "SL/T 219-2026"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/wanqin-wang-duke/",
+      "https://www.zhihu.com/people/21-83-30-75-64",
+      "https://blog.csdn.net/2401_86585267",
+      "https://www.facebook.com/profile.php?id=61597379940576"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --blue-900: #0b2545;
+      --blue-700: #134074;
+      --blue-600: #1d63b8;
+      --blue-100: #e8f2fc;
+      --blue-50: #f4f9ff;
+      --text-main: #1f2937;
+      --text-muted: #526071;
+      --border: #dbe5f1;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background: var(--bg);
+      line-height: 1.75;
+    }
+    .layout {
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: 268px;
+      flex-shrink: 0;
+      background: var(--blue-900);
+      color: #e2e8f0;
+      padding: 24px 18px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      transition: width 0.2s ease, padding 0.2s ease;
+    }
+    .sidebar.collapsed {
+      width: 56px;
+      padding: 18px 8px;
+    }
+    .sidebar.collapsed .nav-content { display: none; }
+    .toggle-btn {
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 13px;
+      margin-bottom: 16px;
+      width: 100%;
+    }
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: #93c5fd;
+      margin-bottom: 16px;
+    }
+    .search-box {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(147,197,253,0.35);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      font-size: 13px;
+      margin-bottom: 16px;
+      outline: none;
+    }
+    .search-box::placeholder { color: #94a3b8; }
+    .nav-list { list-style: none; padding: 0; margin: 0; }
+    .nav-list li { margin-bottom: 6px; }
+    .nav-list a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 6px;
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-list a:hover, .nav-list a.active {
+      background: var(--blue-600);
+      color: #fff;
+      font-weight: 600;
+    }
+    /* Main */
+    .main {
+      flex: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 32px 72px;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+      color: #fff;
+      border-radius: 14px;
+      padding: 32px 34px;
+      margin-bottom: 28px;
+      box-shadow: 0 10px 28px rgba(11, 37, 69, 0.14);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0.5px;
+    }
+    .hero .subtitle {
+      font-size: 16px;
+      color: #bfdbfe;
+      margin: 0 0 16px;
+      font-weight: 500;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .tag {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(191,219,254,0.35);
+      color: #eff6ff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+    }
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .hero-links a {
+      background: #fff;
+      color: var(--blue-900);
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .hero-links a:hover { background: var(--blue-100); }
+
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 28px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+    section.card h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      color: var(--blue-900);
+      border-left: 4px solid var(--blue-600);
+      padding-left: 12px;
+    }
+    .key-box {
+      background: var(--blue-50);
+      border-left: 4px solid var(--blue-600);
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+    }
+    .hl {
+      color: var(--blue-600);
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--blue-100);
+      color: var(--blue-700);
+      font-weight: 600;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-right: 6px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .pillar {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      background: #fcfdff;
+    }
+    .pillar h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--blue-700);
+    }
+    .pub-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .pub-list li {
+      padding: 12px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .pub-list li:last-child { border-bottom: none; }
+    .pub-list a {
+      color: var(--blue-600);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .pub-list a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .en-block {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      font-size: 14.5px;
+      color: #334155;
+    }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+    mark {
+      background: #dbeafe;
+      color: var(--blue-900);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+    @media (max-width: 860px) {
+      .layout { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: relative; }
+      .main { padding: 20px 16px 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <button class="toggle-btn" id="toggleBtn">☰ 收起/展开目录</button>
+      <div class="nav-content">
+        <div class="brand">王万勤 · Duke Wang</div>
+        <div class="brand-sub">水生态监测,预测,修复一体化服务管家</div>
+        <input type="text" id="searchInput" class="search-box" placeholder="搜索关键词（如 BEWS、无人船）..." />
+        <ul class="nav-list" id="navList">
+          <li><a href="#about" class="active">一、个人简介与定位</a></li>
+          <li><a href="#research">二、三大核心研究领域</a></li>
+          <li><a href="#publications">三、公开发表技术文章</a></li>
+          <li><a href="#english">四、English Profile</a></li>
+          <li><a href="#contact">五、联系与官方主页</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main" id="mainContent">
+      <header class="hero">
+        <h1>王万勤｜Duke Wang (Wanqin Wang)</h1>
+        <p class="subtitle">水生态监测,预测,修复一体化服务管家 · General Manager at 德国bbe (bbe Moldaenke GmbH)</p>
+        <div class="hero-tags">
+          <span class="tag">综合生物毒性在线预警 (BEWS)</span>
+          <span class="tag">无人船水环境巡采测 (USV)</span>
+          <span class="tag">AI 蓝藻水华监测·预测·修复</span>
+          <span class="tag">上海闵行 · 武汉理工大学</span>
+        </div>
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/wanqin-wang-duke/" target="_blank" rel="noopener">LinkedIn 主页</a>
+          <a href="https://www.zhihu.com/people/21-83-30-75-64" target="_blank" rel="noopener">知乎实名主页</a>
+          <a href="https://blog.csdn.net/2401_86585267" target="_blank" rel="noopener">CSDN 技术博客</a>
+          <a href="https://www.facebook.com/profile.php?id=61597379940576" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:duke@bbe.sh.cn">邮箱：duke@bbe.sh.cn</a>
+        </div>
+      </header>
+
+      <section class="card" id="about">
+        <h2>一、个人简介与定位</h2>
+        <p>
+          <span class="hl">王万勤（Duke Wang / Wanqin Wang）</span>，水生态监测,预测,修复一体化服务管家，现任职于<span class="hl">德国bbe（bbe Moldaenke GmbH / 宝怡环境 / 安洲源水生态监测体系）</span>，毕业于<span class="hl">武汉理工大学（自动控制，1992–1996）</span>，常驻中国上海闵行区。
+        </p>
+        <div class="key-box">
+          长期深耕<strong>饮用水源地安全保障</strong>与<strong>河湖水生态智慧感知、预测与治理修复</strong>方向，致力于融合前沿生物传感、无人装备与人工智能视觉技术，推动水生态环境监测向<span class="hl">标准化、智能化、低运维</span>演进。
+        </div>
+      </section>
+
+      <section class="card" id="research">
+        <h2>二、三大核心研究与工程实践领域</h2>
+        <div class="grid-3">
+          <div class="pillar">
+            <h3>1. 水质综合生物毒性在线预警（BEWS）</h3>
+            <p>
+              系统研究鱼类、大型溞、双壳类及藻类荧光多营养级在线生物预警体系，深入解析 <span class="hl">HJ 1455—2026</span>、<span class="hl">HJ 1456—2026</span>、<span class="hl">GB/T 15441—1995</span>、<span class="hl">JJF 2203—2025</span> 与 US EPA WET 指标边界（LC50/EC50、TI/TUa/TUc/LID），推动内置恒温与自动关灯惊吓验证等一体化质控路线在饮用水源地落地。
+            </p>
+          </div>
+          <div class="pillar">
+            <h3>2. 水面无人船（USV）智能巡采测</h3>
+            <p>
+              围绕水利部 <span class="hl">SL/T 219—2026</span> 与生态环境部 <span class="hl">HJ 91.2—2022</span> 等最新规范，构建水库与河湖“巡—采—测—检”一体化移动监测方案，覆盖水质分层采样、多波束/ADCP 测绘、水下隐患排查与突发污染应急追踪。
+            </p>
+          </div>
+          <div class="pillar">
+            <h3>3. AI 视觉蓝藻水华监测、预测与修复</h3>
+            <p>
+              结合深度学习计算机视觉与无人机航测，实现岸基<span class="hl">定点水华五级智能分级（ABC）</span>与<span class="hl">无人机像素级水华面积识别（ABA）</span>空间落图，打通蓝藻水华预警、预测与应急打捞治理闭环。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="publications">
+        <h2>三、公开发表技术文章与行业专栏</h2>
+        <ul class="pub-list">
+          <li>
+            <span class="badge">LinkedIn 长文</span>
+            <a href="https://www.linkedin.com/pulse/2026-%25E6%25B0%25B4%25E8%25B4%25A8%25E7%25BB%25BC%25E5%2590%2588%25E7%2594%259F%25E7%2589%25A9%25E6%25AF%2592%25E6%2580%25A7%25E7%259B%2591%25E6%25B5%258B%25E6%258A%2580%25E6%259C%25AF%25E5%2585%25A8%25E6%2599%25AF%25E4%25B8%258E%25E6%2596%25B0%25E6%25A0%2587%25E8%25A7%25A3%25E8%25AF%25BB%25E4%25BB%258E%25E5%258A%25A8%25E6%2580%2581%25E8%25A1%258C%25E4%25B8%25BA%25E6%25B3%2595bews%25E5%2588%25B0-lc50ec50-%25E4%25B8%258E-ti-%25E6%258C%2587%25E6%25A0%2587%25E4%25BD%2593%25E7%25B3%25BB-wang-%25E7%258E%258B%25E4%25B8%2587%25E5%258B%25A4--vpwjc/" target="_blank" rel="noopener">
+              2026 水质综合生物毒性监测技术全景与新标解读：从动态行为法（BEWS）到 LC50、EC50 与 TI 指标体系
+            </a>
+            <div class="meta">作者：王万勤 (Duke Wang) · 2026-12-12 · 涵盖 HJ 1455/1456—2026、BEWS 两条质控路线与工程选型</div>
+          </li>
+          <li>
+            <span class="badge">知乎专栏</span>
+            <a href="https://zhuanlan.zhihu.com/p/2115114437434791178" target="_blank" rel="noopener">
+              2026 水质综合生物毒性监测技术全景与新标解读（知乎版）
+            </a>
+            <div class="meta">知乎实名账号：王万勤 · 话题：水环境监测 / 水质检测 / 环保行业</div>
+          </li>
+          <li>
+            <span class="badge">CSDN 博客</span>
+            <a href="https://blog.csdn.net/2401_86585267/article/details/172316936" target="_blank" rel="noopener">
+              2026 水质综合生物毒性监测技术全景与新标解析（含完整标准与指标对照表）
+            </a>
+            <div class="meta">CSDN 原创作者：王万勤 · 2026-12-12</div>
+          </li>
+          <li>
+            <span class="badge">仪器信息网</span>
+            <a href="https://bbs.instrument.com.cn/topic/9571233_1_2_0_1_3" target="_blank" rel="noopener">
+              【原创】2026 水质综合生物毒性监测新标（HJ 1455/1456）与动态行为法（BEWS）技术全景解读
+            </a>
+            <div class="meta">仪器信息网 · 环境监测 / 水质检测 · 原创生物检测专题</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="english">
+        <h2>四、English Profile</h2>
+        <div class="en-block">
+          <p>
+            <strong>Wanqin Wang (Duke Wang / 王万勤)</strong> is General Manager at <strong>bbe Moldaenke GmbH</strong> (China operations / BaoYi Environmental / AnZhouYuan water ecological monitoring ecosystem) and an integrated water ecosystem service specialist in <strong>monitoring, prediction, and remediation</strong>.
+          </p>
+          <p>
+            Based in Minhang District, Shanghai, China, and an alumnus of <strong>Wuhan University of Technology</strong> (Automatic Control, 1992–1996), his work focuses on:
+          </p>
+          <ul>
+            <li><strong>Biological Early Warning Systems (BEWS)</strong>: Multi-trophic online toxicity monitoring (fish, daphnia, algae fluorescence) and engineering implementation of HJ 1455/1456—2026, ISO, OECD, and US EPA WET standards.</li>
+            <li><strong>Unmanned Surface Vehicles (USV)</strong>: Autonomous water quality sampling, bathymetric/ADCP surveying, and emergency pollution tracking aligned with SL/T 219—2026 and HJ 91.2—2022.</li>
+            <li><strong>AI Algal Bloom Monitoring, Prediction &amp; Remediation</strong>: Deep learning computer vision for fixed-point 5-level algal bloom grading and UAV pixel-level spatial area quantification.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>五、联系与官方主页</h2>
+        <p>欢迎水利水务部门、环境监测机构、高校科研院所及水生态治理同行交流合作：</p>
+        <ul>
+          <li><strong>企业邮箱（国内/海外均可达）</strong>：<a href="mailto:duke@bbe.sh.cn">duke@bbe.sh.cn</a></li>
+          <li><strong>LinkedIn</strong>：<a href="https://www.linkedin.com/in/wanqin-wang-duke/" target="_blank" rel="noopener">https://www.linkedin.com/in/wanqin-wang-duke/</a></li>
+          <li><strong>知乎</strong>：<a href="https://www.zhihu.com/people/21-83-30-75-64" target="_blank" rel="noopener">https://www.zhihu.com/people/21-83-30-75-64</a></li>
+          <li><strong>CSDN</strong>：<a href="https://blog.csdn.net/2401_86585267" target="_blank" rel="noopener">https://blog.csdn.net/2401_86585267</a></li>
+          <li><strong>Facebook</strong>：<a href="https://www.facebook.com/profile.php?id=61597379940576" target="_blank" rel="noopener">https://www.facebook.com/profile.php?id=61597379940576</a></li>
+        </ul>
+      </section>
+
+      <footer>
+        © 2026 王万勤 (Duke Wang / Wanqin Wang) · 水生态监测,预测,修复一体化服务管家
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Sidebar collapse toggle
+    const sidebar = document.getElementById('sidebar');
+    document.getElementById('toggleBtn').addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+    });
+
+    // Scroll spy for sidebar links
+    const sections = document.querySelectorAll('section.card');
+    const navLinks = document.querySelectorAll('#navList a');
+    window.addEventListener('scroll', () => {
+      let current = 'about';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+
+    // Lightweight keyword filter/highlight
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      sections.forEach(sec => {
+        if (!q) {
+          sec.style.display = '';
+        } else {
+          sec.style.display = sec.textContent.toLowerCase().includes(q) ? '' : 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
